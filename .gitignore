@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Keep the empty workflow dirs in git but ignore generated content inside them
+# (stories, specs, docs are tracked — only ignore tooling caches)
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Env
+.env
+.env.local
